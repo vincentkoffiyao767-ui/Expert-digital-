@@ -1,0 +1,6 @@
+{
+  "name": "EXPERT DIGITAL",
+  "description": "Plateforme SaaS de gestion d'agence digitale : personnel, clients, packs, contrats, paiements, graphiques interactifs et rapports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
